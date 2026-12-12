@@ -1,0 +1,99 @@
+{
+  "schema": "cain42.rsi_ho6.preregistration.v1",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "study_id": "RSI-HO-6",
+  "frozen_at": "2026-12-12T06:18:43Z",
+  "validation_domain_family": "combinatorial_number_theory (8 tasks, disjoint from train & eval)",
+  "untouched_evaluation_domains": [
+    "dynamic",
+    "automata_pattern",
+    "symbolic_logic_boolean",
+    "physics_conservation_ode",
+    "information_theory_coding"
+  ],
+  "selected_q_val_v4_pool": {
+    "name": "L4_V4_SPECIALIST_QSTAR",
+    "level": 4,
+    "mechanism": "v4_narrow_2probe_baseline",
+    "screen_mode": "interleaved_fixed",
+    "screen_k": 2,
+    "sequential_racing": false,
+    "max_arity": 3,
+    "agnostic_synergy": false,
+    "cumulative_refine": true,
+    "thompson_bandit": false,
+    "plateau_early_stop": false,
+    "cand_cap": 12
+  },
+  "selected_q_val_v5_pool": {
+    "name": "L4_V4_SPECIALIST_QSTAR",
+    "level": 4,
+    "mechanism": "v4_narrow_2probe_baseline",
+    "screen_mode": "interleaved_fixed",
+    "screen_k": 2,
+    "sequential_racing": false,
+    "max_arity": 3,
+    "agnostic_synergy": false,
+    "cumulative_refine": true,
+    "thompson_bandit": false,
+    "plateau_early_stop": false,
+    "cand_cap": 12
+  },
+  "falsifier_v4_pool_ranked_q1_first": false,
+  "n_seeds": 24,
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6720843,
+    "randomness": "6a38a1a6f910601f6c579b366c2c01cdbe203dbbdae68bfb69afc49bbd27ba7f"
+  },
+  "seeds": [
+    946553,
+    942480,
+    910833,
+    940086,
+    894477,
+    959041,
+    957204,
+    956122,
+    941569,
+    948508,
+    894680,
+    953871,
+    926902,
+    874718,
+    890750,
+    900448,
+    878112,
+    886775,
+    879841,
+    958794,
+    930567,
+    873155,
+    931315,
+    924109
+  ],
+  "arms": [
+    "Q_STAR_VAL_V5_POOL",
+    "Q_STAR_VAL_V4_POOL",
+    "LEVEL3_STATIC_Q1",
+    "LEVEL4_V4_TRAIN_SPECIALIST",
+    "LEVEL2_STATIC_Q0",
+    "COMPUTE_MATCHED_UNIVERSAL_NONREC"
+  ],
+  "primary_endpoint": {
+    "contrast": "Q_STAR_VAL_V5_POOL - LEVEL3_STATIC_Q1 on 5 untouched unseen domains",
+    "sesoi": 0.03,
+    "max_ops_ratio": 1.1,
+    "require_zero_fp": true,
+    "multiplicity": "Holm-Bonferroni FWER alpha=0.05 across all 5 pairwise hypotheses"
+  },
+  "decision_rule": "RSI_HO6_SUPPORTED iff Q_STAR_VAL_V5_POOL - LEVEL3_STATIC_Q1 >= +0.03 AND Holm p<0.05 AND ops_ratio <= 1.10 AND FP == 0. Otherwise RSI_HO6_NOT_SUPPORTED.",
+  "code_hashes": {
+    "cain/meta_evo_v5/phase_rsi_ho6_confirmatory.py": "a928650b65ccbc8c2636a77b39a6131ce5a6ab69bc35d9d5dc98cea220afe8c7",
+    "cain/meta_evo_v5/lodo_meta_evolver_v5.py": "49aa13879a51d949a832418af0db376030d66c40d4ec4512381ed3c10fbe2da5",
+    "cain/meta_evo_v5/universal_nonrec_control_v5.py": "076462df0e8060968de3e0fa2cdb3155a88c01035c4c534a9d179717be0d9c86",
+    "cain/meta_evo_v4/empty_lib_engine_v4.py": "1cd831f1e7afb3bdfee549bfe0edd6519392387b96b25507ad44824a19d55a80",
+    "cain/meta_evo_v4/blinded_evaluator_v4.py": "784b62c3f07bf12ec6ba80ec7b0d7ca38dca95a2e8b314e3355d031e48efaa1e"
+  }
+}

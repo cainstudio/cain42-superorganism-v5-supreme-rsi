@@ -1,0 +1,43 @@
+{
+  "schema": "cain42.ho6_merkle.v1",
+  "generated_at": "2026-12-12T06:21:54Z",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "merkle_root": "8a709fba8c5251958df7fbc89f6d2da0f43503c967743a8960069f95ab39d614",
+  "files": [
+    {
+      "path": "RSI_HO6_PREREGISTRATION.json",
+      "bytes": 3109,
+      "sha256": "193059f928bed5c438e1007a5e579ebb990a26c1e6c40610eac0168a1fda1540"
+    },
+    {
+      "path": "RSI_HO6_PREREGISTRATION.tsq",
+      "bytes": 70,
+      "sha256": "3696d4e45248d7100f9cbbfdbfc411d6ae06d4345f5647724ad2c7d08c0e6fb0"
+    },
+    {
+      "path": "RSI_HO6_PREREGISTRATION.tsr",
+      "bytes": 6636,
+      "sha256": "e7171b6d5fa20b88a05622b73801fbf8552706a7cd79eb727820c4cd8ceb9b10"
+    },
+    {
+      "path": "RSI_HO6_REPORT.md",
+      "bytes": 1695,
+      "sha256": "bf7637cb339b98eaa9c474a5e7b65a8e2bfc71e5b3dbfa058fa569bb9a3f7bd2"
+    },
+    {
+      "path": "RSI_HO6_RESULTS.json",
+      "bytes": 83759,
+      "sha256": "c4ea118d2b86301dedd6b78669db95679b7e8170a6d11e71773515fdcb84c018"
+    },
+    {
+      "path": "SIGNING_PUBLIC_KEY.pem",
+      "bytes": 113,
+      "sha256": "ae363133c9fc9c0b7d152954bad96646c3b805204b6fe11fe473b0797c5ba6f1"
+    },
+    {
+      "path": "verify_ho6_offline.py",
+      "bytes": 4363,
+      "sha256": "9e09b5f4368ff18d9bd0b93de56b8503855f56cb9efc17f4d14240e79befa4d1"
+    }
+  ]
+}
