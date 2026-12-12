@@ -1,0 +1,72 @@
+{
+  "schema": "cain42.rsi_elc5_8gen.preregistration.v1",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "study_id": "RSI-ELC-5-8GEN",
+  "frozen_at": "2026-12-12T06:11:56Z",
+  "n_seeds": 24,
+  "n_generations": 8,
+  "empty_library_invariant": "library == [] on EVERY task across all 8 generations and all 8 unseen domains.",
+  "randomness_beacon": {
+    "source": "drand_public_latest",
+    "round": 6720829,
+    "randomness": "205f58a5508ab2f71ffb385961508ed1c3887475092f189e296b920ea7d25dc9"
+  },
+  "seeds": [
+    896799,
+    929081,
+    873480,
+    894371,
+    893870,
+    909069,
+    865183,
+    859615,
+    913881,
+    846038,
+    855070,
+    872163,
+    912155,
+    920158,
+    840549,
+    881897,
+    928193,
+    920740,
+    861115,
+    857434,
+    849405,
+    895244,
+    914006,
+    849934
+  ],
+  "arms": [
+    "V5_RECURSIVE_8GEN_PLATEAU_AWARE",
+    "V4_COMPOUNDER_8GEN_NO_STOP",
+    "FIRST_ORDER_STATIC_P0_8GEN",
+    "COMPUTE_MATCHED_UNIVERSAL_NONREC_8GEN"
+  ],
+  "primary_endpoints": {
+    "E1_GEN8_MINUS_GEN1": {
+      "sesoi": 0.25,
+      "require_slope_ci_gt_0": true,
+      "require_zero_fp": true
+    },
+    "E2_V5_BEATS_FIRST_ORDER_P0": {
+      "sesoi": 0.15,
+      "max_ops_ratio": 1.0
+    },
+    "E3_V5_BEATS_UNIVERSAL_CM": {
+      "sesoi": 0.2,
+      "max_ops_ratio": 1.0
+    },
+    "E4_V5_EFFICIENCY_VS_V4_NO_STOP": {
+      "require_ops_ratio_le_085_and_noninferior_solve": true
+    }
+  },
+  "multiplicity_correction": "Holm-Bonferroni FWER control at alpha=0.05 across all 5 hypotheses",
+  "code_hashes": {
+    "cain/meta_evo_v5/domains_12_v5.py": "0f6c2c327ed4a5c1cd3768700875ea25823d6e41543dd534df065e2a18fa179c",
+    "cain/meta_evo_v5/lodo_meta_evolver_v5.py": "49aa13879a51d949a832418af0db376030d66c40d4ec4512381ed3c10fbe2da5",
+    "cain/meta_evo_v5/universal_nonrec_control_v5.py": "076462df0e8060968de3e0fa2cdb3155a88c01035c4c534a9d179717be0d9c86",
+    "cain/meta_evo_v5/phase_rsi_elc5_8gen_confirmatory.py": "c3201d2432e8c85a4068ede85bc89c0346688cdfe354c021368ffdbf93ad75c2"
+  }
+}

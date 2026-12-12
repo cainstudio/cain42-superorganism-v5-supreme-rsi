@@ -1,0 +1,116 @@
+{
+  "schema": "cain42.rfc6962_merkle_manifest.v5",
+  "generated_at": "2026-12-12T06:14:14Z",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "key_disclosure": "Signed with internal FIRME AI CORPORATION Ed25519 mission key (SIGNING_PUBLIC_KEY.pem); NOT an external CA signature.",
+  "file_count": 21,
+  "merkle_root": "4fdb2b79e24c4eb0f268cf218023f9aa8275ef9a7962e4c752cef2ac5564d607",
+  "files": [
+    {
+      "path": "CAIN_SUPERORGANISM_V5_FINAL_REPORT.md",
+      "bytes": 6920,
+      "sha256": "83ca524c04f34a49eff2ea583be17f5d26f22dadfabe50619688f244cc883fcb"
+    },
+    {
+      "path": "CAIN_V5_EXTERNAL_REPRODUCTION_KIT/Dockerfile",
+      "bytes": 282,
+      "sha256": "374ebcc2c3dd7d0f4278d036ac6f63e2f3a431236c0bff9ad535248cfa3e5e60"
+    },
+    {
+      "path": "CAIN_V5_EXTERNAL_REPRODUCTION_KIT/README.md",
+      "bytes": 775,
+      "sha256": "d529b80f1daa1fb29d9183e82d7fe5244508d5c95b79726a8ba5889bacc8c96b"
+    },
+    {
+      "path": "CAIN_V5_EXTERNAL_REPRODUCTION_KIT/REPLICATION_REPORT_TEMPLATE.md",
+      "bytes": 471,
+      "sha256": "2bcd8c31dce20ba9038285b6c0a892b0e66f9a3cb74b53475fa7fe46114ee2ee"
+    },
+    {
+      "path": "CAIN_V5_EXTERNAL_REPRODUCTION_KIT/reproduce_all.sh",
+      "bytes": 419,
+      "sha256": "3104ac1e8d058ee0c9353107447b7b2a6ff26bf44201a636270edcf03938f1d6"
+    },
+    {
+      "path": "CAIN_V5_EXTERNAL_REPRODUCTION_KIT/requirements.txt",
+      "bytes": 80,
+      "sha256": "5895a20d6d11aa41938257b5e04e25c04af441d875468eb5887138a3e99cc510"
+    },
+    {
+      "path": "CAIN_V5_EXTERNAL_REPRODUCTION_KIT/verify_offline.sh",
+      "bytes": 150,
+      "sha256": "9a4622bde0964b9101b912168b4fc942e8014f2574d9c5fa54997f8f21cd4605"
+    },
+    {
+      "path": "CAIN_V5_FAILURE_REGISTER.json",
+      "bytes": 1372,
+      "sha256": "a22892badea9b95e95e1bb177ba53cd5c25ed513585c2e8d898a6962172d2094"
+    },
+    {
+      "path": "CAIN_V5_SECURITY_VERIFICATION_REPORT.md",
+      "bytes": 1344,
+      "sha256": "9d042b0edd5edfce2bba95268b28333218826cffab8fe9e45c4a23943d7e0eef"
+    },
+    {
+      "path": "CAIN_V5_SYNERGY_MEMORY_SCIENTIST.json",
+      "bytes": 12434,
+      "sha256": "918ba9ea866ede20f3423c72b0aaf34338299d10878277462bf9727c265321b3"
+    },
+    {
+      "path": "RSI_ELC5_8GEN_PREREGISTRATION.json",
+      "bytes": 2103,
+      "sha256": "975bd62a817d740f4abaaeff79bf5f68de54c71959e26d385b85987446cf7aee"
+    },
+    {
+      "path": "RSI_ELC5_8GEN_PREREGISTRATION.tsq",
+      "bytes": 69,
+      "sha256": "00fc33233136874b4f23c8e241a534f73846a413631f912dd75736cb609bde3c"
+    },
+    {
+      "path": "RSI_ELC5_8GEN_PREREGISTRATION.tsr",
+      "bytes": 6636,
+      "sha256": "455a3574597d2e712789d33cfbaa32dd0f8b4341f34fd2f4cba47ea8555aa6c0"
+    },
+    {
+      "path": "RSI_ELC5_8GEN_RESULTS.json",
+      "bytes": 359721,
+      "sha256": "56c40341ab5e0dfe01f692c95a079662e49cc636ca03df36d70042dd81b41571"
+    },
+    {
+      "path": "RSI_HO5_PREREGISTRATION.json",
+      "bytes": 3632,
+      "sha256": "c2e01ee1cfa13d72667911f775ea0bce4733e2cebed20ce454e4a1270b564b17"
+    },
+    {
+      "path": "RSI_HO5_PREREGISTRATION.tsq",
+      "bytes": 69,
+      "sha256": "4ac58277802fcdfd7f2395998c147c9adb0d12e1152da47fa1d91eeba1a30ffe"
+    },
+    {
+      "path": "RSI_HO5_PREREGISTRATION.tsr",
+      "bytes": 6636,
+      "sha256": "5b5048fb097c45fc7696686af4b66a1db585459c684b61f26106fa5a903abb5e"
+    },
+    {
+      "path": "RSI_HO5_RESULTS.json",
+      "bytes": 140777,
+      "sha256": "d24cc9a0f9906b4212abe66fcef9b9bb7280647116c7f60458d38d54f2857ded"
+    },
+    {
+      "path": "SIGNING_PUBLIC_KEY.pem",
+      "bytes": 113,
+      "sha256": "ae363133c9fc9c0b7d152954bad96646c3b805204b6fe11fe473b0797c5ba6f1"
+    },
+    {
+      "path": "V4_INDEPENDENT_FORENSIC_AUDIT.json",
+      "bytes": 3843,
+      "sha256": "24681a014b83eeb545c3a9caa368af2f7a006b73e4d734105fab270b60ffcd40"
+    },
+    {
+      "path": "verify_superorganism_v5_offline.py",
+      "bytes": 14879,
+      "sha256": "24a85f5435056af8da58cad089dfda35e1e9d17ab26babee6c9e95fba2250ff7"
+    }
+  ]
+}

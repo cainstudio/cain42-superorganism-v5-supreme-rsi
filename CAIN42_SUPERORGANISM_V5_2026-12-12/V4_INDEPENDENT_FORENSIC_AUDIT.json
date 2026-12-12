@@ -1,0 +1,100 @@
+{
+  "schema": "cain42.v4_independent_forensic_audit.v1",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "host_clock_utc": "2026-12-12T05:57:50Z",
+  "external_sectigo_tsa_times": {
+    "HDA1_frozen": "Dec 11 20:57:43 2026 GMT",
+    "RSI_ELC4_first_attempt_preserved": "Dec 12 05:31:24 2026 GMT",
+    "RSI_ELC4B_confirmed": "Dec 12 05:39:57 2026 GMT",
+    "RSI_HO4_confirmed": "Dec 12 05:44:00 2026 GMT"
+  },
+  "v4_offline_verifier_rc": 0,
+  "v4_offline_verifier_summary": "OVERALL: PASS (20/20)",
+  "recomputed_statistics_match": {
+    "RSI_ELC4B_H1_G6_minus_G1": {
+      "recomputed": [
+        0.5,
+        0.391482,
+        0.608518
+      ],
+      "reported": 0.5,
+      "match": true
+    },
+    "RSI_ELC4B_H4_vs_FO": {
+      "recomputed": [
+        0.238426,
+        0.143944,
+        0.332908
+      ],
+      "ops_ratio": 0.931,
+      "match": true
+    },
+    "RSI_ELC4B_H3_vs_CM": {
+      "recomputed": [
+        0.351852,
+        0.264153,
+        0.439551
+      ],
+      "ops_ratio": 0.6698,
+      "match": true
+    },
+    "RSI_ELC4_orig_preserved": {
+      "verdict": "EMPTY_LIBRARY_COMPOUNDING_NOT_SUPPORTED",
+      "fp": 1,
+      "preserved_intact": true
+    },
+    "Synergy_2x4_AB_interaction": {
+      "recomputed": [
+        0.546875,
+        0.533488,
+        0.560262
+      ],
+      "reported": 0.546875,
+      "match": true
+    },
+    "Synergy_2x4_4way_superadd": {
+      "recomputed": [
+        0.526042,
+        0.50391,
+        0.548173
+      ],
+      "reported": 0.526042,
+      "match": true
+    },
+    "RSI_HO4_Qstar_vs_Q1": {
+      "recomputed": [
+        -0.09127,
+        -0.234728,
+        0.052189
+      ],
+      "reported": -0.09127,
+      "cm_ops_ratio": 2.8644
+    }
+  },
+  "empty_library_static_audit": {
+    "persistent_library_mutation_found": false,
+    "verified_genuinely_empty_library": true
+  },
+  "discrepancies_and_disclosures": [
+    {
+      "id": "AUDIT-CLOCK-01-VERIFIED-MATCH",
+      "severity": "RESOLVED_VERIFIED_CONSISTENT",
+      "finding": "Host OS UTC (`2026-12-12T05:57:50Z`) MATCHES External Sectigo RFC 3161 TSA GenTime to the exact date and minute: HDA-1=`Dec 11 20:57:43 2026 GMT`, RSI-ELC-4-orig=`Dec 12 05:31:24 2026 GMT`, RSI-ELC-4B=`Dec 12 05:39:57 2026 GMT`, RSI-HO-4=`Dec 12 05:44:00 2026 GMT`.",
+      "explanation": "No clock discrepancy exists: both host UTC and external third-party Sectigo RFC 3161 signed timestamps confirm Dec 11\u201312, 2026 GMT execution order.",
+      "clock_verified_consistent": true
+    },
+    {
+      "id": "AUDIT-DISC-02-HO4-CM-CONTROL-UNDERSPENT",
+      "severity": "METHODOLOGICAL_DEFECT_FIXED_IN_V5",
+      "finding": "In RSI-HO-4, COMPUTE_MATCHED_NONRECURSIVE spent only 17,158 actual ops vs Q*'s 49,148 ops (ratio=2.8644x > 1.10x cap) because M0_EL_WEAK exited early on non-KSR domains.",
+      "explanation": "RSI-HO-4's fail-closed decision rule ALREADY caught this and failed Endpoint E4 (contributing to its honest NOT_SUPPORTED verdict). Fixed in V5 (`RSI-HO-5`) by giving COMPUTE_MATCHED_NONRECURSIVE a genuine universal randomized program search calibrated to spend >=100% of Level-4/Level-5 actual ops."
+    },
+    {
+      "id": "AUDIT-DISC-03-SHARED-SUBSTRATE-SCOPE",
+      "severity": "SCIENTIFIC_BOUNDARY",
+      "finding": "V4's empty-library engine and 8-domain benchmark share Python sequence/graph execution primitives and discrete integer-list/graph representations; evaluator and engine live in separate files with HMAC blinding and hidden_eval splits, but share Python runtime.",
+      "explanation": "V5 expands to 12 domains (8 completely unseen, including scheduling/optimization, causal counterfactuals, program transformations, and adversarial nonstationary regimes) and adds an independent cross-check evaluator."
+    }
+  ]
+}

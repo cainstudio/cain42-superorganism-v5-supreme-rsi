@@ -1,0 +1,529 @@
+{
+  "schema": "cain42.v5_synergy_memory_scientist.v1",
+  "organization": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-12T06:13:56Z",
+  "three_way_synergy_8unseen": {
+    "n_seeds": 10,
+    "cells_8": {
+      "X0Y0Z0": {
+        "solve_mean": 0.0,
+        "ops_mean": 64.0,
+        "fp": 0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "X1Y0Z0": {
+        "solve_mean": 0.0,
+        "ops_mean": 640.0,
+        "fp": 0,
+        "per_seed": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "X0Y1Z0": {
+        "solve_mean": 0.28125,
+        "ops_mean": 637.4,
+        "fp": 0,
+        "per_seed": [
+          0.28125,
+          0.28125,
+          0.28125,
+          0.28125,
+          0.28125,
+          0.28125,
+          0.28125,
+          0.28125,
+          0.28125,
+          0.28125
+        ]
+      },
+      "X1Y1Z0": {
+        "solve_mean": 0.815625,
+        "ops_mean": 5927.4,
+        "fp": 0,
+        "per_seed": [
+          0.84375,
+          0.84375,
+          0.8125,
+          0.8125,
+          0.84375,
+          0.78125,
+          0.84375,
+          0.8125,
+          0.8125,
+          0.75
+        ]
+      },
+      "X0Y0Z1": {
+        "solve_mean": 0.15625,
+        "ops_mean": 730.6,
+        "fp": 0,
+        "per_seed": [
+          0.15625,
+          0.15625,
+          0.15625,
+          0.15625,
+          0.15625,
+          0.15625,
+          0.15625,
+          0.15625,
+          0.15625,
+          0.15625
+        ]
+      },
+      "X1Y0Z1": {
+        "solve_mean": 0.15625,
+        "ops_mean": 1284.5,
+        "fp": 0,
+        "per_seed": [
+          0.15625,
+          0.15625,
+          0.15625,
+          0.15625,
+          0.15625,
+          0.15625,
+          0.15625,
+          0.15625,
+          0.15625,
+          0.15625
+        ]
+      },
+      "X0Y1Z1": {
+        "solve_mean": 0.440625,
+        "ops_mean": 1176.1,
+        "fp": 0,
+        "per_seed": [
+          0.4375,
+          0.46875,
+          0.4375,
+          0.4375,
+          0.4375,
+          0.4375,
+          0.4375,
+          0.4375,
+          0.4375,
+          0.4375
+        ]
+      },
+      "X1Y1Z1": {
+        "solve_mean": 0.90625,
+        "ops_mean": 5549.8,
+        "fp": 0,
+        "per_seed": [
+          1.0,
+          0.875,
+          0.90625,
+          0.90625,
+          0.875,
+          0.875,
+          0.90625,
+          0.90625,
+          0.96875,
+          0.84375
+        ]
+      }
+    },
+    "interaction_XY_2way": {
+      "n": 10,
+      "mean": 0.534375,
+      "sd": 0.031076,
+      "se": 0.009827,
+      "t": 54.3779,
+      "p_one_sided_approx": 0.0,
+      "ci95_t": [
+        0.515114,
+        0.553636
+      ],
+      "ci95_boot": [
+        0.515625,
+        0.55
+      ],
+      "cohens_d": 17.1958,
+      "wins": 10,
+      "ties": 0,
+      "losses": 0
+    },
+    "total_3way_superadditivity": {
+      "n": 10,
+      "mean": 0.46875,
+      "sd": 0.046585,
+      "se": 0.014731,
+      "t": 31.8198,
+      "p_one_sided_approx": 1.722674430232301e-222,
+      "ci95_t": [
+        0.439876,
+        0.497624
+      ],
+      "ci95_boot": [
+        0.440625,
+        0.496875
+      ],
+      "cohens_d": 10.0623,
+      "wins": 10,
+      "ties": 0,
+      "losses": 0
+    },
+    "Z_complementary_gain_on_top_of_XY": {
+      "n": 10,
+      "mean": 0.090625,
+      "sd": 0.042823,
+      "se": 0.013542,
+      "t": 6.6923,
+      "p_one_sided_approx": 1.0983917143006928e-11,
+      "ci95_t": [
+        0.064083,
+        0.117167
+      ],
+      "ci95_boot": [
+        0.065625,
+        0.115625
+      ],
+      "cohens_d": 2.1163,
+      "wins": 10,
+      "ties": 0,
+      "losses": 0
+    }
+  },
+  "adaptive_causal_memory_v5": {
+    "n_seeds": 12,
+    "regimes": {
+      "CLEAN_UNSEEN_TRANSFER": {
+        "policies": {
+          "PERMANENT_INHERIT_ALL": {
+            "solve_mean": 0.927083,
+            "ops_mean": 2028.8,
+            "cap_per_1k_mean": 0.459482,
+            "hits_mean": 4.83,
+            "pruned_mean": 0.0,
+            "fp": 0
+          },
+          "SELECTIVE_SIGNATURE_V5": {
+            "solve_mean": 0.927083,
+            "ops_mean": 1974.8,
+            "cap_per_1k_mean": 0.472711,
+            "hits_mean": 4.08,
+            "pruned_mean": 0.0,
+            "fp": 0
+          },
+          "ADAPTIVE_FORGETTING_V5": {
+            "solve_mean": 0.927083,
+            "ops_mean": 2269.1,
+            "cap_per_1k_mean": 0.410129,
+            "hits_mean": 1.83,
+            "pruned_mean": 13.75,
+            "fp": 0
+          },
+          "DELIBERATE_REDISCOVERY": {
+            "solve_mean": 0.916667,
+            "ops_mean": 2458.9,
+            "cap_per_1k_mean": 0.373826,
+            "hits_mean": 0.0,
+            "pruned_mean": 0.0,
+            "fp": 0
+          },
+          "HYBRID_CAUSAL_V5": {
+            "solve_mean": 0.927083,
+            "ops_mean": 2154.9,
+            "cap_per_1k_mean": 0.432383,
+            "hits_mean": 3.0,
+            "pruned_mean": 11.5,
+            "fp": 0
+          }
+        },
+        "HYBRID_vs_PERMANENT_ops": {
+          "n": 12,
+          "mean": 126.166667,
+          "sd": 83.734248,
+          "se": 24.171995,
+          "t": 5.2195,
+          "p_one_sided_approx": 8.968462449182441e-08,
+          "ci95_t": [
+            78.789556,
+            173.543777
+          ],
+          "ci95_boot": [
+            86.083333,
+            178.666667
+          ],
+          "cohens_d": 1.5068,
+          "wins": 12,
+          "ties": 0,
+          "losses": 0
+        },
+        "HYBRID_vs_PERMANENT_cap1k": {
+          "n": 12,
+          "mean": -0.027099,
+          "sd": 0.018574,
+          "se": 0.005362,
+          "t": -5.054,
+          "p_one_sided_approx": 0.9999997836799854,
+          "ci95_t": [
+            -0.037608,
+            -0.01659
+          ],
+          "ci95_boot": [
+            -0.038054,
+            -0.018216
+          ],
+          "cohens_d": -1.459,
+          "wins": 0,
+          "ties": 0,
+          "losses": 12
+        },
+        "HYBRID_vs_REDISCOVERY_cap1k": {
+          "n": 12,
+          "mean": 0.058558,
+          "sd": 0.024727,
+          "se": 0.007138,
+          "t": 8.2036,
+          "p_one_sided_approx": 1.166349126891711e-16,
+          "ci95_t": [
+            0.044567,
+            0.072548
+          ],
+          "ci95_boot": [
+            0.044742,
+            0.071769
+          ],
+          "cohens_d": 2.3682,
+          "wins": 12,
+          "ties": 0,
+          "losses": 0
+        }
+      },
+      "POISONED_SHIFT_STRESS": {
+        "policies": {
+          "PERMANENT_INHERIT_ALL": {
+            "solve_mean": 0.927083,
+            "ops_mean": 2477.5,
+            "cap_per_1k_mean": 0.375865,
+            "hits_mean": 4.83,
+            "pruned_mean": 0.0,
+            "fp": 0
+          },
+          "SELECTIVE_SIGNATURE_V5": {
+            "solve_mean": 0.927083,
+            "ops_mean": 2202.9,
+            "cap_per_1k_mean": 0.42344,
+            "hits_mean": 4.08,
+            "pruned_mean": 0.0,
+            "fp": 0
+          },
+          "ADAPTIVE_FORGETTING_V5": {
+            "solve_mean": 0.927083,
+            "ops_mean": 2390.1,
+            "cap_per_1k_mean": 0.38924,
+            "hits_mean": 1.83,
+            "pruned_mean": 53.75,
+            "fp": 0
+          },
+          "DELIBERATE_REDISCOVERY": {
+            "solve_mean": 0.916667,
+            "ops_mean": 2458.9,
+            "cap_per_1k_mean": 0.373826,
+            "hits_mean": 0.0,
+            "pruned_mean": 0.0,
+            "fp": 0
+          },
+          "HYBRID_CAUSAL_V5": {
+            "solve_mean": 0.927083,
+            "ops_mean": 2275.9,
+            "cap_per_1k_mean": 0.409216,
+            "hits_mean": 3.0,
+            "pruned_mean": 51.5,
+            "fp": 0
+          }
+        },
+        "HYBRID_vs_PERMANENT_ops": {
+          "n": 12,
+          "mean": -201.583333,
+          "sd": 87.336818,
+          "se": 25.211968,
+          "t": -7.9955,
+          "p_one_sided_approx": 0.9999999999999993,
+          "ci95_t": [
+            -250.99879,
+            -152.167877
+          ],
+          "ci95_boot": [
+            -242.666667,
+            -149.666667
+          ],
+          "cohens_d": -2.3081,
+          "wins": 1,
+          "ties": 0,
+          "losses": 11
+        },
+        "HYBRID_vs_PERMANENT_cap1k": {
+          "n": 12,
+          "mean": 0.033352,
+          "sd": 0.014911,
+          "se": 0.004304,
+          "t": 7.7484,
+          "p_one_sided_approx": 4.652708419929392e-15,
+          "ci95_t": [
+            0.024915,
+            0.041788
+          ],
+          "ci95_boot": [
+            0.024528,
+            0.04082
+          ],
+          "cohens_d": 2.2368,
+          "wins": 11,
+          "ties": 0,
+          "losses": 1
+        },
+        "HYBRID_vs_REDISCOVERY_cap1k": {
+          "n": 12,
+          "mean": 0.035391,
+          "sd": 0.022709,
+          "se": 0.006556,
+          "t": 5.3985,
+          "p_one_sided_approx": 3.360109383465822e-08,
+          "ci95_t": [
+            0.022542,
+            0.04824
+          ],
+          "ci95_boot": [
+            0.022614,
+            0.046976
+          ],
+          "cohens_d": 1.5584,
+          "wins": 10,
+          "ties": 0,
+          "losses": 2
+        }
+      }
+    }
+  },
+  "scientist_v5_methodology_evolution": {
+    "evaluator_sha256": "784b62c3f07bf12ec6ba80ec7b0d7ca38dca95a2e8b314e3355d031e48efaa1e",
+    "evaluator_integrity_ok": true,
+    "M_SCI_0_baseline": {
+      "mode": "M_SCI_0_SEQUENTIAL_UNIFORM",
+      "final_solve_rate": 0.777778,
+      "verified_discoveries": 2,
+      "falsified_hypotheses": 8,
+      "negative_controls_rejected": 3,
+      "total_research_ops": 42511,
+      "verified_per_10k_ops": 0.4705,
+      "solve_gain_per_10k_ops": 0.183,
+      "false_positives": 0,
+      "log": [
+        {
+          "id": "H01_NEG_PLACEBO",
+          "stage": "confirmed_reject",
+          "ds": 0.0,
+          "verdict": "FALSIFIED"
+        },
+        {
+          "id": "H02_BEAM_ALONE",
+          "stage": "confirmed_reject",
+          "ds": 0.0,
+          "verdict": "FALSIFIED"
+        },
+        {
+          "id": "H03_DEDUP_ALONE",
+          "stage": "confirmed_reject",
+          "ds": 0.0,
+          "verdict": "FALSIFIED"
+        },
+        {
+          "id": "H04_PRIOR_ALONE",
+          "stage": "confirmed_reject",
+          "ds": 0.0,
+          "verdict": "FALSIFIED"
+        },
+        {
+          "id": "H05_FAIL_FAST",
+          "stage": "confirmed_reject",
+          "ds": 0.0,
+          "verdict": "FALSIFIED"
+        },
+        {
+          "id": "H06_NEG_ROLLBACK",
+          "stage": "confirmed_reject",
+          "ds": 0.0,
+          "verdict": "FALSIFIED"
+        },
+        {
+          "id": "H07_GFIX_NONGRAPH",
+          "stage": "confirmed_reject",
+          "ds": 0.0,
+          "verdict": "FALSIFIED"
+        },
+        {
+          "id": "H08_SYNERGY_BEAM_2S",
+          "stage": "confirmed",
+          "ds": 0.6111,
+          "verdict": "VERIFIED"
+        },
+        {
+          "id": "H09_NEG_DROP_2S",
+          "stage": "confirmed_reject",
+          "ds": -0.6111,
+          "verdict": "FALSIFIED"
+        },
+        {
+          "id": "H10_DUAL_DEPTH3",
+          "stage": "confirmed",
+          "ds": 0.1667,
+          "verdict": "VERIFIED"
+        }
+      ]
+    },
+    "M_SCI_1_self_improved": {
+      "mode": "M_SCI_1_EIG_SCREENED",
+      "final_solve_rate": 0.888889,
+      "verified_discoveries": 3,
+      "falsified_hypotheses": 0,
+      "negative_controls_rejected": 0,
+      "total_research_ops": 43036,
+      "verified_per_10k_ops": 0.6971,
+      "solve_gain_per_10k_ops": 0.2065,
+      "false_positives": 0,
+      "log": [
+        {
+          "id": "H08_SYNERGY_BEAM_2S",
+          "stage": "confirmed",
+          "ds": 0.6111,
+          "verdict": "VERIFIED"
+        },
+        {
+          "id": "H05_FAIL_FAST",
+          "stage": "confirmed",
+          "ds": 0.1111,
+          "verdict": "VERIFIED"
+        },
+        {
+          "id": "H10_DUAL_DEPTH3",
+          "stage": "confirmed",
+          "ds": 0.1667,
+          "verdict": "VERIFIED"
+        }
+      ]
+    },
+    "methodology_improvement_verified": true
+  }
+}
