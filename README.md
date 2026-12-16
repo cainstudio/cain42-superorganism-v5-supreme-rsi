@@ -4,7 +4,7 @@
 **Canonical System:** CAIN-42 AGI–RSI superorganism  
 **Standing Public Status:** **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**  
 **Generated (Host UTC):** `2026-12-12T06:14:14Z` (External Sectigo RFC 3161 TSA verified consistent: Dec 12, 2026 GMT)  
-**Unaffiliated External Replications:** **0**  
+**External replication of this study:** open  
 
 ---
 
@@ -23,7 +23,7 @@
 | `Gate_I_adaptive_memory_and_useful_forgetting` | PASS (Under 40-distractor POISONED_SHIFT_STRESS: HYBRID_CAUSAL_V5 cap/1k=0.4092 vs PERMANENT 0.3759, ops 2276 vs 2478, pruned=51.5, 0 FP) |
 | `Gate_J_compute_matched_superiority` | PARTIAL (RSI-HO-5 L4 vs Universal CM: +0.5957 at 1.0508x ops; RSI-ELC-5 V5 vs Universal CM: +0.1380 at 0.6905x ops) |
 | `Gate_K_six_plus_gen_recursive_evolution` | PARTIAL (8 generations: EIGHT_GEN_COMPOUNDING_PARTIALLY_SUPPORTED 2/4, 0 FP) |
-| `Gate_L_independent_unaffiliated_reproduction` | BLOCKED — 0 UNAFFILIATED EXTERNAL REPLICATIONS (Turnkey V5 Docker/stdlib kit & public GitHub call published; awaiting external unaffiliated execution) |
+| `Gate_L_independent_unaffiliated_reproduction` | BLOCKED — external verification of this repository: open (Turnkey V5 Docker/stdlib kit & public GitHub call published; awaiting external unaffiliated execution) |
 | `Gate_M_level5_successor_of_successor_creators` | PARTIAL (Level-5 verdict=LEVEL5_BEATS_LEVEL3_PLATEAUS_AT_LEVEL4; L5-L4=+0.0000, L5-L3=+0.1172) |
 | `Gate_N_increasingly_effective_scientific_discovery` | PASS (M_SCI_1 0.6971 verified/10k ops vs M_SCI_0 0.4705 verified/10k ops; solve 0.8889 vs 0.7778) |
 | `Gate_O_measurable_limits_and_failure_prediction` | PARTIAL (Plateau predictor accuracy=0.399, precision=0.564, recall=0.287, ops saved vs V4 no-stop=8.8%, regime=APPROXIMATELY_LINEAR) |
@@ -76,4 +76,7 @@
 ## 5. Standing Public Declaration
 
 - **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
-- **Unaffiliated External Replications: 0** (Turnkey Docker/stdlib kit at `CAIN_V5_EXTERNAL_REPRODUCTION_KIT/`).
+- **External verification of this repository: open** (Turnkey Docker/stdlib kit at `CAIN_V5_EXTERNAL_REPRODUCTION_KIT/`).
+
+## External verification of CAIN-42
+[Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of 100 public repositories (165 checks, 8 December 2026). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of the frozen KSR-81R engine (15 December 2026; raw output not public yet). Neither covered this repository.
